@@ -15,7 +15,7 @@ The course uses the n8n free trial, because it needs no installation. Use this p
 
    ```sh
    docker volume create n8n_data
-   docker run -d --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n n8nio/n8n
+   docker run -d --name n8n -p 127.0.0.1:5678:5678 -v n8n_data:/home/node/.n8n n8nio/n8n
    ```
 
    The first command makes a place for your data, so it stays when n8n restarts. The second one downloads n8n and starts it.
