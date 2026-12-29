@@ -1,0 +1,9 @@
+booking_id,customer_name,pickup_place,drop_place,pickup_time,driver_name,status,fare_usd
+101,Omar,Central Station,Lake View Hotel,"Today, 9:15 AM",Leena,Completed,14
+102,Grace,Green Park,City Hospital,"Today, 11:00 AM",Victor,Completed,11
+103,Daniel,Maple Street 22,Airport Terminal 1,"Today, 4:45 PM",Leena,Canceled,32
+104,Nina,Airport Terminal 2,Hill Road 8,"Today, 6:30 PM",Sam,Driver on the way,28
+105,Yusuf,Science Museum,Central Station,"Today, 7:00 PM",Victor,Driver assigned,12
+106,Elena,River Mall,Oak Avenue 5,"Today, 8:30 PM",Not assigned yet,Confirmed,16
+107,Kofi,Hill Road 31,Airport Terminal 1,"Tomorrow, 5:00 AM",Not assigned yet,Confirmed,30
+108,Mei,City Library,Green Park,"Tomorrow, 10:20 AM",Not assigned yet,Confirmed,9
