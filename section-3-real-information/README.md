@@ -45,7 +45,7 @@ A **tool** is one specific thing that the agent is allowed to do.
 5. Beside **Value**, click the small star button. Now the agent fills in the booking number by itself.
 6. Close the panel, and rename the box to `Bookings`.
 7. Replace the system message with [lecture-3.1.txt](../instructions/lecture-3.1.txt).
-8. Ask: `Where is my cab? My booking number is 104.`
+8. Start a new session in the chat, and ask: `Where is my cab? My booking number is 104.`
 
 **Done when:** the answer says Airport Terminal 2, 6:30 PM, Sam, and driver on the way.
 
@@ -59,6 +59,7 @@ The agent thinks, acts, checks the result, and repeats until it can answer.
 2. In the log, find the first **OpenAI Chat Model** step. It decides to use a tool.
 3. Click **Bookings**, and see the row that it found.
 4. Click the last **OpenAI Chat Model** step. It writes the answer.
+5. Type `Thank you!` and look at the log again. This time, the agent doesn't need the bookings.
 
 **Done when:** you can point to think, act and answer in the log.
 
@@ -73,6 +74,7 @@ The agent thinks, acts, checks the result, and repeats until it can answer.
 3. Rename the box to `Company rules`.
 4. Replace the system message with [lecture-3.3.txt](../instructions/lecture-3.3.txt).
 5. Ask: `What happens if I cancel booking 104 now?`
+6. In the `company-rules` table, change the fee from $5 to $6. Start a new session and ask again. Then change it back to $5.
 
 **Done when:** it says that canceling is free up to 10 minutes before the pickup, and costs $5 after that.
 

@@ -20,7 +20,8 @@ There is no lab. You will build each part yourself in sections 2 to 4.
 
 - **The course files.** [How to get them](../README.md#1-get-the-course-files)
 - **An n8n account.** You create it in lecture 1.4.
-- **Time.** The course is less than three hours of video, plus the labs. The free trial lasts 14 days, so plan to finish in that time. One free weekend is enough.
+
+The course is less than three hours of video, plus the labs. n8n gives you a 14-day trial period. If you complete the course within the trial period, the free trial account is enough. One free weekend is enough time.
 
 ## 1.4 Set up n8n
 
@@ -29,7 +30,7 @@ There is no lab. You will build each part yourself in sections 2 to 4.
 1. Open [n8n.io](https://n8n.io) and click **Get started**.
 2. Type your email address and click **Continue**. Follow the steps on the screen.
 3. Wait while n8n prepares your workspace.
-4. Mark the last day of your trial in your calendar: today plus 14 days.
+4. Mark the end of your trial period in your calendar.
 
 **Create the project**
 

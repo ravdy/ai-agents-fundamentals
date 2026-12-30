@@ -1,0 +1,97 @@
+{
+  "name": "Booking reminder (no AI)",
+  "nodes": [
+    {
+      "id": "af5ad4fa-9f7d-4a7c-a27d-ffc71f2b2c05",
+      "name": "Start by hand",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "c4b89fe1-6c09-4517-a691-e78fed154ff3",
+      "name": "Find bookings with a driver",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        260,
+        0
+      ],
+      "parameters": {
+        "resource": "row",
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "cab-bookings"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "status",
+              "condition": "eq",
+              "keyValue": "Driver assigned"
+            }
+          ]
+        },
+        "returnAll": true
+      }
+    },
+    {
+      "id": "17988ddf-542f-46a7-85e7-5f34b0dac35d",
+      "name": "Write the reminder",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        520,
+        0
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "de959057-55a6-4414-b45f-c3516c029b68",
+              "name": "reminder",
+              "value": "=Hello {{ $json.customer_name }}, this is a reminder from Marigold Cabs. Your pickup is at {{ $json.pickup_place }}. Time: {{ $json.pickup_time }}. Your driver is {{ $json.driver_name }}.",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Start by hand": {
+      "main": [
+        [
+          {
+            "node": "Find bookings with a driver",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Find bookings with a driver": {
+      "main": [
+        [
+          {
+            "node": "Write the reminder",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

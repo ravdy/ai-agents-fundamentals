@@ -36,17 +36,26 @@ You need two things: the course files, and an n8n account.
 
 ### 1. Get the course files
 
-**The easy way**
+**If you have a GitHub account: fork it, then clone your copy**
 
-1. At the top of this GitHub page, click the green **Code** button.
+1. At the top of this GitHub page, click **Fork**, and then **Create fork**. Now you have a copy of this repository in your own account.
+2. Clone your copy. Replace `YOUR-ACCOUNT` with your GitHub name:
+
+   ```sh
+   git clone https://github.com/YOUR-ACCOUNT/ai-agents-fundamentals.git
+   ```
+
+You can keep your own work in your copy. If the course files change later, click **Sync fork** on the page of your copy.
+
+**If you don't have a GitHub account: download the files**
+
+1. Click the green **Code** button.
 2. Choose **Download ZIP**.
 3. Unzip the file.
 
-You don't need a GitHub account.
+**Extra: download with a script**
 
-**With a script**
-
-If you're comfortable with a terminal, run one of these instead. It downloads everything into a new folder named `ai-agents-fundamentals`.
+If you're comfortable with a terminal, you can also run one of these. It downloads everything into a new folder named `ai-agents-fundamentals`.
 
 Mac or Linux:
 
@@ -66,7 +75,7 @@ powershell -ExecutionPolicy Bypass -File .\get-course-files.ps1
 
 Lecture 1.4 shows this step by step. You don't need a credit card.
 
-> **The free trial lasts 14 days.** If you complete all the lectures in that time, the free trial account is enough for this course. If you keep one weekend free, you can finish the whole course, including the labs.
+> **n8n gives you a 14-day trial period.** If you complete the course within the trial period, the free trial account is enough. If you keep one weekend free, you can finish the whole course, including the labs.
 
 When the trial ends and you don't upgrade, n8n deletes your workspace. Lecture 6.4 shows how to save your work first.
 
@@ -118,7 +127,7 @@ Would you like to run n8n on your own system instead? See [Run n8n locally](run-
 
 | Lecture | What you learn | Lab |
 |---|---|---|
-| 5.1 Workflow or agent? | When a fixed rule is better | Send a booking reminder without AI |
+| 5.1 Workflow or agent? | When a fixed rule is better | Write a booking reminder without AI |
 | 5.2 Triggers | Starting work without a person | Run a daily summary of bookings |
 | 5.3 MCP | One common plug for tools | |
 | 5.4 More than one agent | When to split the work | Add a second agent for refund questions |
@@ -138,9 +147,9 @@ Would you like to run n8n on your own system instead? See [Run n8n locally](run-
 | Folder | What it has |
 |---|---|
 | `section-1-…` to `section-6-…` | The steps for every lecture |
-| `files/` | Sample bookings, company rules and test questions |
+| `files/` | Sample bookings, company rules, test questions, a cost sheet and a plan for your own agent |
 | `instructions/` | The agent's instructions for each lecture, ready to copy |
-| `workflows/` | The finished assistant, and a copy after sections 2 and 3 |
+| `workflows/` | The finished assistant, a copy after sections 2 and 3, and the lab files for sections 4 and 5 |
 | `scripts/` | Scripts that download the course files |
 
 **Stuck?** Import the workflow for the section before yours, and continue from there. [How to import a workflow](workflows/README.md)
@@ -149,6 +158,5 @@ Would you like to run n8n on your own system instead? See [Run n8n locally](run-
 
 - Use only the sample files. Don't put real customer or company information into a practice project.
 - Never put a password or an API key into a file that you share.
-- Try things. If something fails, you learn why.
 
 n8n changes its screens from time to time, so a button may have a slightly different name. These steps were checked with n8n 3.7.

@@ -1,0 +1,9 @@
+item,value,where_to_find_it
+Tokens in for one conversation,6000,The log of your chat. Add the numbers of every answer
+Tokens out for one conversation,400,The log of your chat. Add the numbers of every answer
+Price for 1 million tokens in (USD),0.75,The price page of the AI company (checked in December 2026)
+Price for 1 million tokens out (USD),4.50,The price page of the AI company (checked in December 2026)
+Conversations in one day,100,Your own estimate
+Days in one month,30,
+Cost of one conversation (USD),=B2/1000000*B4+B3/1000000*B5,Calculated
+Cost of the model for one month (USD),=B8*B6*B7,Calculated

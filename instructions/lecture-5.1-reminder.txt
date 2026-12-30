@@ -1,0 +1,1 @@
+Hello {{ $json.customer_name }}, this is a reminder from Marigold Cabs. Your pickup is at {{ $json.pickup_place }}. Time: {{ $json.pickup_time }}. Your driver is {{ $json.driver_name }}.

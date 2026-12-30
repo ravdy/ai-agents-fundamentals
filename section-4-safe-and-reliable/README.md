@@ -27,7 +27,7 @@ flowchart LR
 | Company rules | All the rules | Nothing |
 | Cancel booking | | Only the status, only to `Canceled` |
 
-Open each tool and check that its settings match this table.
+Open each tool and check that its settings match this table. Then open **AI Agent** and look at **Max Iterations** under **Options**. It limits how many times the agent can repeat its loop for one message.
 
 **Done when:** you can explain why the agent can't change a fare.
 
@@ -72,7 +72,24 @@ Open the log before you change anything, and change one thing at a time.
 | The tool returned nothing, or the wrong row | The tool's settings and the table |
 | It didn't use a tool at all | The tool's description and the instructions |
 
-**Lab: repair a broken assistant.** The workflow for this lab will be added with the lecture.
+**Lab: repair a broken assistant**
+
+1. Create a new workflow. From the three-dot menu beside its name, click **Import JSON** and choose [broken-assistant.json](../workflows/broken-assistant.json).
+2. Open **OpenAI Chat Model** once, and check your credential and the model.
+3. Ask: `Where is my cab? My booking number is 104.` It can't find the booking.
+4. In the log, click **Bookings**. Look at what went in, and what came out. Then find the problem in the tool's settings, and fix it.
+5. Start a new session, and ask again.
+6. Ask: `What happens if I cancel booking 104 now?` Find the second problem in the same way.
+
+<details>
+<summary>Show the answers</summary>
+
+1. **Bookings** compares the number with the column `fare_usd`. Change the column to `booking_id`.
+2. **Company rules** reads the table `cab-bookings`. Change it to `company-rules`.
+
+</details>
+
+**Done when:** both answers are right, and you didn't change the instructions.
 
 ## 4.5 Security
 
