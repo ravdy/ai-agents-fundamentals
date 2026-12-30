@@ -27,8 +27,8 @@ The model, or **LLM** (large language model), reads the message and writes the a
 2. Choose **On chat message**, then close the panel.
 3. Click the plus beside the box. Search for `AI Agent` and choose the first result. Close the panel.
 4. Under the agent, click the plus below **Chat Model** and choose **OpenAI Chat Model**.
-5. As the credential, choose **Gateway credits**. This is the AI credit in your trial.
-6. As the model, choose **gpt-5.4-mini**, or another small model if it isn't in your list. Close the panel.
+5. Check the credential. **Gateway credits** is already selected. This is the AI credit in your trial.
+6. n8n starts with a bigger model, such as **gpt-6.1-terra**. Change it to **gpt-5.4-mini**, or to another small model if it isn't in your list. Close the panel.
 7. Click **Open chat** and type: `My cab is 20 minutes late. What should I do?`
 
 **Done when:** you get a general answer.
@@ -58,7 +58,7 @@ A model reads small pieces of text, called **tokens**. You pay for the tokens th
 **Lab: read the token count**
 
 1. Ask a short question in the chat.
-2. In the log beside the chat, click **OpenAI Chat Model** and find the token numbers.
+2. In the log beside the chat, click **OpenAI Chat Model**. You see the total number of tokens. Point at it to see **Prompt** (tokens in) and **Completion** (tokens out).
 3. Send a much longer message and compare the numbers.
 
 **Done when:** you see that the longer message uses more tokens.

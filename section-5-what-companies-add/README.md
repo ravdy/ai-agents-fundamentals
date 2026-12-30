@@ -84,7 +84,7 @@ Cost is tokens in, plus tokens out, multiplied by the number of conversations. T
 
 **Lab: estimate the cost of one month**
 
-1. Ask your assistant two questions in one session. In the log, add up the tokens in and the tokens out.
+1. Ask your assistant two questions in one session. In the log, point at the token number of each answer. Add up **Prompt** (tokens in) and **Completion** (tokens out).
 2. Open [cost-sheet.csv](../files/cost-sheet.csv) in a spreadsheet, and type your numbers.
 3. Check today's prices on the [price page of the model](https://developers.openai.com/api/docs/models/gpt-5.4-mini).
 
