@@ -12,7 +12,7 @@ In this section, you put your assistant live, check it one last time, and plan a
 2. Keep the mode **Hosted Chat**. Set **Authentication** to **n8n User Auth**, so that only people who are signed in to your n8n can open it.
 3. Change **Initial Message(s)** to `Hello! This is the Marigold Cabs assistant. How can I help you with your booking?`
 4. Close the box, and click **Publish**. Type a version name, and click **Publish** again.
-5. Open the **Chat URL** in a new tab, and ask about booking 104.
+5. Open the **Chat URL** in a new tab. The first time, n8n asks for permission to run the workflow with your sign-in. Click **Allow access**. Then ask about booking 104.
 6. In n8n, open the **Executions** tab and look at the log of your message.
 7. Click the arrow beside **Published**, and unpublish the workflow.
 
@@ -52,9 +52,9 @@ Start with a small task that happens often, is easy to check, and is easy to fix
 When the trial ends and you don't upgrade, n8n deletes your workspace. After that, you can still [download your workflows](https://docs.n8n.io/deploy/use-n8n-cloud/download-workflows) for 90 days, but it's safer to save them now.
 
 1. Open your workflow, and click **Export JSON** in the three-dot menu beside its name.
-2. Open the **Data tables** tab, and click **Download CSV** in the three-dot menu of each table.
+2. Open the **Data tables** tab, and click **Download CSV** in the three-dot menu of each table. In the window that opens, click **Download**.
 3. Keep the files in a safe place.
 
 You can import them again into a paid n8n account, or into [n8n on your own system](../run-n8n-locally.md).
 
-**What to learn next.** First, build the small agent from your plan. Then connect one real tool, such as your email, with a practice account. After that, choose one topic to go deeper: RAG, MCP or a little Python.
+**What to learn next.** First, build the small agent from your plan, and show people your project. Then connect one real tool, such as your email, with a practice account. After that, choose one topic to go deeper: RAG, MCP or a little Python.

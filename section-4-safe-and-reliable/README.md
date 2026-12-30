@@ -44,7 +44,7 @@ For a risky step, the agent waits until a person says yes.
 5. Under **Approval Options**, set **Type of Approval** to **Approve and Disapprove**.
 6. Connect **Cancel booking** below `Ask a person first`.
 7. Replace the system message with [lecture-4.2.txt](../instructions/lecture-4.2.txt).
-8. Ask: `Please cancel booking 105.` Click **Decline** and check the table. Then ask again, and click **Approve**.
+8. Ask: `Please cancel booking 105.` The request appears in the chat. It says that the agent wants to run the tool `Cancel_booking`, and it shows the booking number, 105. Click **Decline** and check the table. Then ask again, and click **Approve**.
 
 **Done when:** the booking changes only after you click **Approve**. Set 105 back to `Driver assigned` afterward.
 

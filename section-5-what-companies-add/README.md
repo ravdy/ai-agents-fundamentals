@@ -22,8 +22,8 @@ If the steps are always the same, use a fixed workflow. If the next step depends
 
 1. Create a new workflow with the name `Booking reminder`. For the first step, choose the manual trigger.
 2. Add a **Data table** box that gets rows from `cab-bookings`. Add the condition `status` **Equals** `Driver assigned`, and turn on **Return All**.
-3. Add an **Edit Fields** box. Add a field with the name `reminder`, and paste the text from [lecture-5.1-reminder.txt](../instructions/lecture-5.1-reminder.txt).
-4. Click **Execute workflow**, and open the last box.
+3. Add an **Edit Fields** box. Add a field with the name `reminder`, and paste the text from [lecture-5.1-reminder.txt](../instructions/lecture-5.1-reminder.txt). The names in curly brackets are the columns of the table.
+4. Click **Execute** at the bottom of the canvas, and open the last box.
 
 **Done when:** you see a reminder for Yusuf, with the Science Museum, 7:00 PM and Victor.
 
@@ -41,9 +41,9 @@ A **trigger** starts a workflow. It can be a time, an event or a person.
 2. Add an **AI Agent**. Under **Source for Prompt (User Message)**, choose **Define below**, and paste [lecture-5.2.txt](../instructions/lecture-5.2.txt).
 3. Add the **OpenAI Chat Model**, as in lecture 2.2.
 4. Add a **Data table Tool** with the description `Read all the cab bookings.` The operation is **Get**, and the table is `cab-bookings`. Turn on **Return All**. Rename it to `All bookings`.
-5. Click **Execute workflow**, and open the output of the agent.
+5. Click **Execute** at the bottom of the canvas, and open the output of the agent.
 
-**Done when:** the numbers in the summary match your table. Bookings 106, 107 and 108 don't have a driver.
+**Done when:** the numbers in the summary match your table. Bookings 106, 107 and 108 don't have a driver. The summary may show the customers' names instead: Elena, Kofi and Mei.
 
 The schedule works only after you click **Publish**. Unpublish the workflow when you don't need it, because every run uses credit.
 
@@ -88,6 +88,6 @@ Cost is tokens in, plus tokens out, multiplied by the number of conversations. T
 2. Open [cost-sheet.csv](../files/cost-sheet.csv) in a spreadsheet, and type your numbers.
 3. Check today's prices on the [price page of the model](https://developers.openai.com/api/docs/models/gpt-5.4-mini).
 
-**Done when:** you have a cost for one conversation and for one month.
+**Done when:** you have a cost for one conversation and for one month. In the video, one conversation has about 2,500 tokens in and 100 tokens out. That costs about $0.0023, or about $7 for 3,000 conversations in a month.
 
 An n8n plan also has a [limit on runs in one month](https://n8n.io/pricing). In our chat, every message is one run.

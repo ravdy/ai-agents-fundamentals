@@ -5,7 +5,7 @@ Build your first AI agent, step by step, without writing code.
 This repository has the steps, sample files and workflows for the course. Keep it open while you watch the lectures.
 
 - **Level:** beginner. You don't need programming knowledge.
-- **Video:** less than three hours, in 29 short lectures.
+- **Video:** about one and a half hours, in 29 short lectures.
 - **Practice:** most lectures have a hands-on lab.
 - **Tool:** [n8n](https://n8n.io), with its free 14-day trial.
 

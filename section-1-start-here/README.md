@@ -21,7 +21,7 @@ There is no lab. You will build each part yourself in sections 2 to 4.
 - **The course files.** [How to get them](../README.md#1-get-the-course-files)
 - **An n8n account.** You create it in lecture 1.4.
 
-The course is less than three hours of video, plus the labs. n8n gives you a 14-day trial period. If you complete the course within the trial period, the free trial account is enough. One free weekend is enough time.
+The course is about one and a half hours of video, plus the labs. n8n gives you a 14-day trial period. If you complete the course within the trial period, the free trial account is enough. One free weekend is enough time.
 
 ## 1.4 Set up n8n
 

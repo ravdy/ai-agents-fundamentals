@@ -15,11 +15,19 @@ AI answers differ a little each time, so your wording won't be the same as in th
 
 ## 2.1 What is an AI agent?
 
-An AI agent is an AI model that gets a goal, decides the next step, and uses tools to reach that goal. A simple chatbot only answers from what it knows. There is no lab.
+An AI agent is an AI model that gets a goal, decides the next step, and uses tools to reach that goal. There is no lab.
+
+| | Chatbot | AI agent |
+|---|---|---|
+| **Information** | Answers from what it already knows | Can look up the latest information |
+| **Steps** | Gives one reply | Can take several steps before it replies |
+| **Action** | Tells you how to cancel your cab | Can cancel it for you, after a person approves |
 
 ## 2.2 The model
 
-The model, or **LLM** (large language model), reads the message and writes the answer.
+The model, or **LLM** (Large Language Model), reads the message and writes the answer.
+
+You don't need to create a model. AI companies build the models, and n8n connects to one of them. The credit in your free trial pays for it.
 
 **Lab: build your first AI chat**
 

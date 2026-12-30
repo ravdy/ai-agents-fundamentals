@@ -56,7 +56,7 @@ The agent thinks, acts, checks the result, and repeats until it can answer.
 **Lab: follow one question in the log**
 
 1. Ask about booking 105.
-2. In the log, find the first **OpenAI Chat Model** step. It decides to use a tool.
+2. In the log, find the first **OpenAI Chat Model** step. Its output is empty, because it chose a tool and didn't write an answer yet.
 3. Click **Bookings**, and see the row that it found.
 4. Click the last **OpenAI Chat Model** step. It writes the answer.
 5. Type `Thank you!` and look at the log again. This time, the agent doesn't need the bookings.
@@ -65,7 +65,7 @@ The agent thinks, acts, checks the result, and repeats until it can answer.
 
 ## 3.3 Company knowledge
 
-**RAG** means retrieval-augmented generation. In simple words: first look it up, then answer. Our table is small, so the agent reads all of it. Bigger systems search for the right part first.
+**RAG** means Retrieval-Augmented Generation. In simple words: first look it up, then answer. Our table is small, so the agent reads all of it. Bigger systems search for the right part first.
 
 **Lab: connect the company rules**
 
@@ -84,10 +84,12 @@ Sometimes a model writes something that sounds right but isn't true. This is cal
 
 **Lab: teach it to say "I don't know"**
 
-1. Ask `Do you have child seats?` The rules don't say anything about this. Look closely at the answer.
+1. Ask: `My booking is 104. Will the cab have a child seat?` The bookings and the rules don't say anything about this. Look closely at the answer.
 2. Replace the system message with [lecture-3.4.txt](../instructions/lecture-3.4.txt). It adds one part: use only what the tools show, and never guess.
 3. Start a new session and ask the same question.
-4. Ask about booking 999, which doesn't exist.
+4. Ask: `Where is my cab? My booking number is 999.` This booking doesn't exist.
+
+Your assistant may already be careful before step 2. The new line is still useful, because a model doesn't answer the same way every time.
 
 **Done when:** it says that it doesn't have the information, and it doesn't invent a booking.
 
